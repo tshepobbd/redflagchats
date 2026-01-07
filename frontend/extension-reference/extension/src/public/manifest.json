@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Clippr - Long video to viral clips plugin.",
+  "version": "1.0.0",
+  "description": "Quick access to clippr.site for creating viral clips from long videos.",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/logo.png",
+    "48": "icons/logo.png",
+    "128": "icons/logo.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/logo.png",
+      "48": "icons/logo.png",
+      "128": "icons/logo.png"
+    }
+  },
+  "permissions": [
+    "identity",
+    "storage"
+  ],
+  "oauth2": {
+    "client_id": "66328600272-d8e95v4vi257ruclf49pqq1oq46ipvi3.apps.googleusercontent.com",
+    "scopes": [
+      "openid",
+      "email",
+      "profile"
+    ]
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "externally_connectable": {
+    "matches": [
+      "https://clippr.site/*",
+      "http://localhost:3001/*",
+      "https://localhost:3001/*"
+    ]
+  }
+}
+

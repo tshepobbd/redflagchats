@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Detect Red Flags in Chat Screenshots",
+  "version": "1.0",
+  "description": "Detect psychological red flags in chat conversations using AI analysis",
+  "icons": {
+    "16": "redflag-icon.png",
+    "32": "redflag-icon.png",
+    "48": "redflag-icon.png",
+    "64": "redflag-icon.png",
+    "128": "redflag-icon.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "identity"
+  ],
+  "oauth2": {
+    "client_id": "17420634642-hn8scg72n4ke7o1uuv5hqu90b3c96sqg.apps.googleusercontent.com",
+    "scopes": [
+      "openid",
+      "email",
+      "profile"
+    ]
+  },
+  "options_page": "options.html",
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "http://127.0.0.1:3000/*"
+  ],
+  "action": {
+    "default_title": "Open Side Panel"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; connect-src 'self' http://localhost:3000 http://127.0.0.1:3000 https://*.googleapis.com https://*.google.com https://*.firebaseio.com https://*.firebase.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://*.cloudfront.net https://dcuf6xhwx2g83.cloudfront.net https://*.execute-api.us-east-1.amazonaws.com https://dj6d0fsl79.execute-api.us-east-1.amazonaws.com wss://*.firebaseio.com"
+  }
+}
+

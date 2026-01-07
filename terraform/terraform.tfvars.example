@@ -1,0 +1,35 @@
+# Example terraform.tfvars file
+# Copy this to terraform.tfvars and update with your values
+# Note: terraform.tfvars is optional - Terraform will use defaults if not provided
+
+aws_region = "us-east-1"
+environment = "dev"
+project_name = "redflagchats"
+s3_bucket_name = "images"
+
+# Update with your actual CORS origins
+allowed_cors_origins = [
+  "chrome-extension://your-extension-id",
+  "https://yourdomain.com"
+]
+
+# Optional: Custom domain for API (for CloudFront custom domain)
+api_domain_name = ""
+
+# CloudFront price class (PriceClass_100 = US/Europe only, PriceClass_200 = includes Asia, PriceClass_All = worldwide)
+cloudfront_price_class = "PriceClass_100"
+
+# Firebase Configuration (for Lambda environment variables)
+# These will be passed to Lambda as environment variables
+firebase_project_id = "redflagchats"
+firebase_client_email = "firebase-adminsdk-fbsvc@redflagchats.iam.gserviceaccount.com"
+firebase_private_key = "-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\n"
+
+# OpenAI API Key
+openai_api_key = "your-openai-api-key"
+
+# DodoPayments Configuration
+dodo_payments_webhook_key = "your-webhook-key"
+dodo_payments_bearer_token = "your-bearer-token"
+dodo_payments_environment = "live_mode"
+
